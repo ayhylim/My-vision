@@ -16,10 +16,10 @@ const About = () => {
             {/* Left Content */}
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-bold">
-                Tentang <span className="text-primary">Yogz Creative</span>
+                Tentang <span className="text-primary">Rizkch EasyCode</span>
               </h2>
               <p className="text-muted-foreground leading-relaxed">
-                <span className="text-primary font-semibold">Yogz Creative</span> adalah layanan{" "}
+                <span className="text-primary font-semibold">Rizkch EasyCode</span> adalah layanan{" "}
                 <span className="italic">jasa pembuatan website freelance</span> yang dikelola oleh saya, Yoga — seorang web developer freelance yang berfokus membantu UMKM, pemilik travel, dan bisnis lokal membangun kehadiran online yang profesional.
               </p>
               <p className="text-muted-foreground leading-relaxed">

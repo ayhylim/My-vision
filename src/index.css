@@ -7,59 +7,59 @@ All colors MUST be HSL.
 */
 
 @layer base {
-  :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 98%;
+    :root {
+        --background: 0 0% 5%;
+        --foreground: 0 0% 95%;
 
-    --card: 0 0% 8%;
-    --card-foreground: 0 0% 98%;
+        --card: 0 0% 7%;
+        --card-foreground: 0 0% 95%;
 
-    --popover: 0 0% 6%;
-    --popover-foreground: 0 0% 98%;
+        --popover: 0 0% 7%;
+        --popover-foreground: 0 0% 95%;
 
-    --primary: 45 97% 54%;
-    --primary-foreground: 0 0% 10%;
+        --primary: 190 90% 50%;
+        --primary-foreground: 0 0% 5%;
 
-    --secondary: 0 0% 14%;
-    --secondary-foreground: 0 0% 98%;
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 95%;
 
-    --muted: 0 0% 18%;
-    --muted-foreground: 0 0% 65%;
+        --muted: 0 0% 12%;
+        --muted-foreground: 0 0% 60%;
 
-    --accent: 45 97% 54%;
-    --accent-foreground: 0 0% 10%;
+        --accent: 190 90% 50%;
+        --accent-foreground: 0 0% 5%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 95%;
 
-    --border: 0 0% 20%;
-    --input: 0 0% 20%;
-    --ring: 45 97% 54%;
+        --border: 0 0% 15%;
+        --input: 0 0% 15%;
+        --ring: 190 90% 50%;
 
-    --radius: 0.75rem;
+        --radius: 0.75rem;
 
-    /* Brand colors */
-    --brand-yellow: 45 97% 54%;
-    --brand-yellow-dark: 45 95% 45%;
-    --brand-dark: 0 0% 4%;
-    --brand-darker: 0 0% 2%;
-    
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(0 0% 4%), hsl(0 0% 8%));
-    --gradient-yellow: linear-gradient(135deg, hsl(45 97% 54%), hsl(45 95% 45%));
-    
-    /* Effects */
-    --shadow-glow: 0 0 40px hsl(45 97% 54% / 0.3);
-    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
-  }
+        /* Brand colors */
+        --brand-yellow: 45 97% 54%;
+        --brand-yellow-dark: 45 95% 45%;
+        --brand-dark: 0 0% 4%;
+        --brand-darker: 0 0% 2%;
+
+        /* Gradients */
+        --gradient-hero: linear-gradient(135deg, hsl(0 0% 4%), hsl(0 0% 8%));
+        --gradient-yellow: linear-gradient(135deg, hsl(45 97% 54%), hsl(45 95% 45%));
+
+        /* Effects */
+        --shadow-glow: 0 0 40px hsl(45 97% 54% / 0.3);
+        --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+    }
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
+    * {
+        @apply border-border;
+    }
 
-  body {
-    @apply bg-background text-foreground;
-  }
+    body {
+        @apply bg-background text-foreground;
+    }
 }

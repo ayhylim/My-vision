@@ -35,7 +35,7 @@ const Contact = () => {
                     <MessageCircle className="h-6 w-6 text-primary" />
                   </div>
                   <span className="text-sm text-muted-foreground">WhatsApp</span>
-                  <span className="text-sm font-medium">+62 878-7269-8234</span>
+                  <span className="text-sm font-medium">+62 877-6435-6115</span>
                 </div>
 
                 <div className="flex flex-col items-center gap-2 p-4">
@@ -43,7 +43,7 @@ const Contact = () => {
                     <Mail className="h-6 w-6 text-primary" />
                   </div>
                   <span className="text-sm text-muted-foreground">Email</span>
-                  <span className="text-sm font-medium">contact@yogzcreative.com</span>
+                  <span className="text-sm font-medium">muhammad.rizki.ramadhan272@gmail.com</span>
                 </div>
 
                 <div className="flex flex-col items-center gap-2 p-4">
@@ -51,7 +51,7 @@ const Contact = () => {
                     <Phone className="h-6 w-6 text-primary" />
                   </div>
                   <span className="text-sm text-muted-foreground">Phone</span>
-                  <span className="text-sm font-medium">+62 878-7269-8234</span>
+                  <span className="text-sm font-medium">+62 877-6435-6115</span>
                 </div>
               </div>
 
@@ -60,7 +60,7 @@ const Contact = () => {
                 <Button
                   size="lg"
                   className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-primary/50 transition-all px-8"
-                  onClick={() => window.open("https://wa.me/6287872698234?text=Halo! Saya tertarik untuk konsultasi membuat website", "_blank")}
+                  onClick={() => window.open("https://wa.me/6287764356115?text=Halo! Saya tertarik untuk konsultasi membuat website", "_blank")}
                 >
                   <MessageCircle className="mr-2 h-5 w-5" />
                   Mulai Konsultasi Gratis

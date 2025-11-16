@@ -15,7 +15,6 @@ const Index = () => {
       <Hero />
       <About />
       <Services />
-      <Portfolio />
       <Pricing />
       <Testimonials />
       <Contact />

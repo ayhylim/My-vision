@@ -5,21 +5,21 @@ const Testimonials = () => {
   const testimonials = [
     {
       name: "Budi Santoso",
-      role: "Owner - Bali Adventure Tours",
-      content: "Website yang dibuat Yogz Creative sangat membantu bisnis tour saya. Desainnya menarik dan mudah digunakan. Sekarang booking meningkat 40%!",
+      role: "",
+      content: "Website yang dibuat Rizkch EasyCode sangat membantu bisnis tour saya. Desainnya menarik dan mudah digunakan. Sekarang booking meningkat 40%!",
       rating: 5,
       avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face",
     },
     {
       name: "Siti Rahma",
-      role: "Owner - Fashion Store Online",
+      role: "",
       content: "Pelayanan sangat profesional dan cepat. Website toko online saya jadi lebih modern dan penjualan meningkat drastis. Highly recommended!",
-      rating: 5,
+      rating: 4,
       avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face",
     },
     {
       name: "Ahmad Fauzi",
-      role: "CEO - Tech Solutions Inc",
+      role: "",
       content: "Kualitas website company profile yang dibuat sangat memuaskan. Responsif, cepat, dan SEO-friendly. Tepat dengan apa yang kami butuhkan!",
       rating: 5,
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",

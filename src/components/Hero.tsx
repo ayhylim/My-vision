@@ -55,7 +55,7 @@ const Hero = () => {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            Butuh website untuk bisnis kamu? <span className="text-primary font-semibold">Yogz Creative</span>, siap bantu buatkan website company profile, landing page, hingga toko online yang optimal dan menarik pelanggan.
+            Butuh website untuk bisnis kamu? <span className="text-primary font-semibold">Rizkch EasyCode</span>, siap bantu buatkan website company profile, landing page, hingga toko online yang optimal dan menarik pelanggan.
           </p>
 
           {/* CTA Buttons */}
