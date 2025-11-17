@@ -119,7 +119,7 @@ const Pricing = () => {
                                     size="lg"
                                     onClick={() =>
                                         window.open(
-                                            "https://wa.me/6281234567890?text=Halo, saya tertarik dengan paket " +
+                                            "https://wa.me/6287764356115?text=Halo, saya tertarik dengan paket " +
                                                 plan.name,
                                             "_blank"
                                         )
@@ -141,7 +141,7 @@ const Pricing = () => {
                         size="lg"
                         onClick={() =>
                             window.open(
-                                "https://wa.me/6281234567890?text=Halo, saya ingin konsultasi untuk paket custom",
+                                "https://wa.me/6287764356115?text=Halo, saya ingin konsultasi untuk paket custom",
                                 "_blank"
                             )
                         }
