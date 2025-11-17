@@ -30,8 +30,10 @@ const Navbar = () => {
                             Layanan
                         </button>
                         <button
-                            onClick={() => scrollToSection("portfolio")}
-                            className="text-foreground hover:text-primary transition-colors"
+                            onClick={() => {
+                                window.open("https://rzky-ramadhan.web.app/", "_self");
+                            }}
+                            className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
                         >
                             Portfolio
                         </button>
@@ -76,7 +78,9 @@ const Navbar = () => {
                             Layanan
                         </button>
                         <button
-                            onClick={() => scrollToSection("portfolio")}
+                            onClick={() => {
+                                window.open("https://rzky-ramadhan.web.app/", "_blank");
+                            }}
                             className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
                         >
                             Portfolio

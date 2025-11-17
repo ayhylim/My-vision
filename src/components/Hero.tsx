@@ -82,7 +82,9 @@ const Hero = () => {
                             size="lg"
                             variant="outline"
                             className="border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all"
-                            onClick={() => document.getElementById("portfolio")?.scrollIntoView({behavior: "smooth"})}
+                            onClick={() => {
+                                window.open("https://rzky-ramadhan.web.app/", "_self");
+                            }}
                         >
                             Lihat Portfolio
                         </Button>
