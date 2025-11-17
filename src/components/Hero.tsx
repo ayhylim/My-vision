@@ -33,7 +33,7 @@ const Hero = () => {
     return (
         <section
             className="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden"
-            style={{backgroundImage: "url(../.././dist/hero-background.png)"}}
+            style={{backgroundImage: "url(./hero-background.png)"}}
         >
             {/* Background Pattern */}
             <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-secondary/20">
